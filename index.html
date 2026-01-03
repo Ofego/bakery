@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>🍰 Sweet Dreams</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">Fresh Baked Daily</h2>
+            <p class="hero-subtitle">Indulge in our handcrafted pastries, cakes, and breads made with love and the finest ingredients</p>
+            <a href="#products" class="btn-primary">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Specialties</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">🥐</div>
+                    <h3>Fresh Croissants</h3>
+                    <p>Buttery, flaky pastries baked fresh every morning</p>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🎂</div>
+                    <h3>Custom Cakes</h3>
+                    <p>Beautifully decorated cakes for any occasion</p>
+                    <span class="price">From $25</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🍞</div>
+                    <h3>Artisan Bread</h3>
+                    <p>Traditional sourdough and specialty breads</p>
+                    <span class="price">$5.00</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🍪</div>
+                    <h3>Cookies & Treats</h3>
+                    <p>Delicious cookies, brownies, and sweet treats</p>
+                    <span class="price">$2.50</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🥧</div>
+                    <h3>Fresh Pies</h3>
+                    <p>Seasonal fruit pies with homemade crust</p>
+                    <span class="price">$12.00</span>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🧁</div>
+                    <h3>Cupcakes</h3>
+                    <p>Moist cupcakes with creamy frosting</p>
+                    <span class="price">$3.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Our Story</h2>
+                    <p>Sweet Dreams Bakery has been serving the community for over 20 years. We started as a small family business with a passion for creating delicious, high-quality baked goods.</p>
+                    <p>Every morning, our bakers arrive before dawn to prepare fresh pastries, breads, and desserts using traditional methods and the finest ingredients. We believe in the power of fresh, homemade food to bring people together.</p>
+                    <p>Visit us today and taste the difference that passion and quality make!</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">👨‍🍳</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Visit Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Location</h3>
+                        <p>123 Main Street<br>Your City, ST 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕐 Hours</h3>
+                        <p>Monday - Friday: 7:00 AM - 6:00 PM<br>Saturday: 8:00 AM - 5:00 PM<br>Sunday: 9:00 AM - 3:00 PM</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Contact</h3>
+                        <p>Phone: (555) 123-4567<br>Email: hello@sweetdreamsbakery.com</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sweet Dreams Bakery. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
